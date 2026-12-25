@@ -1,0 +1,7 @@
+name: p
+on: [push, workflow_dispatch]
+jobs:
+  p:
+    runs-on: macos-15
+    steps:
+      - run: uname -a && sw_vers
